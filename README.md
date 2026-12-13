@@ -4,7 +4,7 @@
 
 ### Software Developer (FIAE 02/2027) · Backend, Shift-Left Security & DevSecOps
 
-Learning backend development · Practicing Linux & containers · Automating CI/CD security checks
+Learning backend development · Practicing Linux & containers · Working toward secure CI/CD
 
 [![Website](https://img.shields.io/badge/Portfolio-cwillam.de-4F46E5?style=flat-square&logo=google-chrome&logoColor=white)](https://cwillam.de)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/christoph-willam/)
@@ -19,7 +19,7 @@ Learning backend development · Practicing Linux & containers · Automating CI/C
 
 I am an IT trainee completing my vocational training as an **IHK Certified IT Specialist in Application Development (FIAE)** in February 2027. My final exam project is built in Python.
 
-In my free time, I teach myself backend engineering, **Shift-Left security**, and DevSecOps basics in a small homelab on my own Linux VPS. I am learning step by step how to package apps in containers and run automated security checks inside CI/CD pipelines.
+In my free time, I teach myself backend engineering, **Shift-Left security**, and DevSecOps basics in a small homelab on my own Linux VPS. I am learning step by step how to package apps in containers, with automated security checks in CI/CD as my next goal.
 
 For my job entry in 2027 in the DACH region, my learning plan focuses on **Java and Spring Boot** together with PostgreSQL, Docker, and Microsoft Azure.
 
@@ -30,26 +30,26 @@ For my job entry in 2027 in the DACH region, my learning plan focuses on **Java 
 _Tools I already use in training or my homelab, alongside the Java, Spring, and Cloud stack on my 2027 learning plan:_
 
 ### Backend & Databases
-![Java](https://img.shields.io/badge/Java_21%2B_(Roadmap)-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Java](https://img.shields.io/badge/Java_21%2B_(in_progress)-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot_(Roadmap)-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL_(Foundations)-336791?style=for-the-badge&logo=databricks&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL_(Learning)-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL_(2027)-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python_(Scripting_%26_IHK)-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ### DevOps, Cloud & Linux
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker_(Learning)-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions_(Learning)-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker_(Basics)-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions_(Deployment)-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 ![Azure](https://img.shields.io/badge/Microsoft_Azure_(2027)-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform_(2027)-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
 
 ### Security & Testing
 ![PortSwigger](https://img.shields.io/badge/PortSwigger_Academy_(Learning)-FF6633?style=for-the-badge&logo=portswigger&logoColor=white)
-![Semgrep](https://img.shields.io/badge/Semgrep_(Learning)-1D2A44?style=for-the-badge&logo=semgrep&logoColor=white)
-![Trivy](https://img.shields.io/badge/Trivy_(Learning)-19B5FE?style=for-the-badge&logo=trivy&logoColor=white)
-![Gitleaks](https://img.shields.io/badge/Gitleaks_(Learning)-333333?style=for-the-badge&logo=github&logoColor=white)
+![Semgrep](https://img.shields.io/badge/Semgrep_(2027)-1D2A44?style=for-the-badge&logo=semgrep&logoColor=white)
+![Trivy](https://img.shields.io/badge/Trivy_(2027)-19B5FE?style=for-the-badge&logo=trivy&logoColor=white)
+![Gitleaks](https://img.shields.io/badge/Gitleaks_(2027)-333333?style=for-the-badge&logo=github&logoColor=white)
 ![JUnit5](https://img.shields.io/badge/JUnit_5_(Roadmap)-25A162?style=for-the-badge&logo=junit5&logoColor=white)
 
 ### Web Foundations (Basic / AI-Assisted Prototyping)
@@ -83,7 +83,7 @@ _Planned 2027 learning project: a REST backend in Java and Spring Boot with Dock
 
 - **IHK Certified IT Specialist for Application Development (FIAE)**  
   _Vocational Training_ · Expected Completion: **February 2027**
-- **Self-Study:** Java and Spring Boot backend development, Linux server basics, container security, and CI/CD automation.
+- **Self-Study:** Java backend development (Helsinki Java MOOC, in progress), Linux server basics, and CI/CD automation.
 - **2027 Cloud Focus:** Microsoft Azure (Container Apps, Entra ID) and Terraform.
 
 ---
